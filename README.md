@@ -18,6 +18,15 @@ Gebruik het **niet** als een van deze dingen voor jou geldt. De btw klopt dan ni
 Het programma is gemaakt voor een eenmanszaak die per kwartaal btw-aangifte doet. Het begint
 standaard op 1 januari 2027.
 
+## Eerst uitproberen?
+
+[Download de TEST-versie](https://github.com/nilsvandergaag/immes-boekhouding-downloads/releases/latest/download/Immes-boekhouding-TEST-installer.exe)
+en probeer alles uit met verzonnen gegevens. De TEST-versie staat los van het echte programma: je
+kunt ze naast elkaar installeren en ze hebben elk hun eigen gegevens. E-mails uit de TEST-versie
+gaan alleen naar jezelf, nooit naar een klant.
+
+**Maak je echte facturen niet in de TEST-versie.** Links in beeld staat altijd "TEST" als je daarin werkt.
+
 ## Installeren
 
 Je hebt een pc met Windows 10 of 11 nodig (64-bit).
